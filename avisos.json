@@ -3,57 +3,6 @@
   "avisos": [
     {
       "id": "gracias-1",
-      "apps": ["pliegopdf"],
-      "plataformas": ["android", "windows"],
-      "desde": "",
-      "hasta": "",
-      "primerInicio": 5,
-      "cada": 5,
-      "max": 3,
-      "botones": ["otras_apps", "compartir"],
-      "ayudaMenu": true,
-      "enlace": "",
-      "texto": {
-        "es": {
-          "titulo": "¡Gracias por usar Pliego PDF!",
-          "cuerpo": "Gracias por instalar y usar Pliego PDF. Esperamos que te facilite editar, firmar y ordenar tus documentos."
-        },
-        "en": {
-          "titulo": "Thanks for using Pliego PDF!",
-          "cuerpo": "Thank you for installing and using Pliego PDF. We hope it makes editing, signing and organizing your documents easier."
-        },
-        "fr": {
-          "titulo": "Merci d’utiliser Pliego PDF !",
-          "cuerpo": "Merci d’avoir installé Pliego PDF. Nous espérons qu’il vous aide à modifier, signer et organiser vos documents."
-        },
-        "de": {
-          "titulo": "Danke, dass du Pliego PDF nutzt!",
-          "cuerpo": "Danke fürs Installieren und Nutzen von Pliego PDF. Wir hoffen, es macht dir das Bearbeiten, Unterschreiben und Ordnen deiner Dokumente leichter."
-        },
-        "pt": {
-          "titulo": "Obrigado por usar o Pliego PDF!",
-          "cuerpo": "Obrigado por instalar e usar o Pliego PDF. Esperamos que facilite editar, assinar e organizar os seus documentos."
-        },
-        "ru": {
-          "titulo": "Спасибо, что пользуетесь Pliego PDF!",
-          "cuerpo": "Спасибо, что установили Pliego PDF. Надеемся, с ним вам будет проще редактировать, подписывать и упорядочивать документы."
-        },
-        "zh": {
-          "titulo": "感谢使用 Pliego PDF！",
-          "cuerpo": "感谢安装和使用 Pliego PDF。希望它让你编辑、签署和整理文档更轻松。"
-        },
-        "ja": {
-          "titulo": "Pliego PDF をご利用いただきありがとうございます！",
-          "cuerpo": "Pliego PDF をインストールしていただきありがとうございます。文書の編集、署名、整理が楽になれば幸いです。"
-        },
-        "ko": {
-          "titulo": "Pliego PDF를 사용해 주셔서 감사합니다!",
-          "cuerpo": "Pliego PDF를 설치해 주셔서 감사합니다. 문서 편집, 서명, 정리가 더 쉬워지길 바랍니다."
-        }
-      }
-    },
-    {
-      "id": "gracias-1",
       "apps": ["cook"],
       "plataformas": ["android"],
       "desde": "",

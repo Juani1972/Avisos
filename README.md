@@ -1,6 +1,6 @@
 # Avisos
 
-Mensajes emergentes de las apps de Juan Orozco González (Android y Windows).
+Mensajes emergentes de las apps de Juan Orozco González. Por ahora los leen **Cook** y **Te Leo** (Android).
 
 Las apps descargan al arrancar este archivo:
 
@@ -42,7 +42,7 @@ es válido.
 | Campo | Qué hace |
 |---|---|
 | `id` | Nombre del aviso (puede repetirse solo en apps distintas). Si el usuario pulsa «No mostrar más», ese `id` no vuelve a salir. **Para que un aviso vuelva a salir a todos, cámbiale el `id`.** |
-| `apps` | `["todas"]` o una lista: `pliegopdf`, `cook`, `teleo`, `lincescan`, `hermeo`, `warrantyvault`, `tecla`, `taller`, `misalud`… |
+| `apps` | `["todas"]` o una lista. Por ahora leen este archivo: `cook` y `teleo`. |
 | `plataformas` | `android`, `windows` o las dos. Si falta, sale en las dos. |
 | `desde` / `hasta` | Fechas `AAAA-MM-DD` (incluidas). Vacío = sin límite. |
 | `primerInicio` | En qué arranque de la app sale la primera vez. |
