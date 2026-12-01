@@ -1,0 +1,12 @@
+name: Comprobar avisos.json
+on:
+  push:
+    paths: ["avisos.json", "herramientas/**", ".github/workflows/**"]
+  pull_request:
+  workflow_dispatch:
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 herramientas/comprobar.py avisos.json
