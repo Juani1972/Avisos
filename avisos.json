@@ -51,6 +51,57 @@
           "cuerpo": "Pliego PDF를 설치해 주셔서 감사합니다. 문서 편집, 서명, 정리가 더 쉬워지길 바랍니다."
         }
       }
+    },
+    {
+      "id": "gracias-1",
+      "apps": ["cook"],
+      "plataformas": ["android"],
+      "desde": "",
+      "hasta": "",
+      "primerInicio": 5,
+      "cada": 5,
+      "max": 3,
+      "botones": ["otras_apps", "compartir"],
+      "ayudaMenu": true,
+      "enlace": "",
+      "texto": {
+        "es": {
+          "titulo": "¡Gracias por usar Cook!",
+          "cuerpo": "Gracias por instalar y usar Cook. Esperamos que te ayude a organizar el menú de la semana y la compra."
+        },
+        "en": {
+          "titulo": "Thanks for using Cook!",
+          "cuerpo": "Thank you for installing and using Cook. We hope it helps you plan the week’s meals and your shopping."
+        },
+        "fr": {
+          "titulo": "Merci d’utiliser Cook !",
+          "cuerpo": "Merci d’avoir installé Cook. Nous espérons qu’il vous aide à organiser les menus de la semaine et les courses."
+        },
+        "de": {
+          "titulo": "Danke, dass du Cook nutzt!",
+          "cuerpo": "Danke fürs Installieren und Nutzen von Cook. Wir hoffen, es hilft dir, den Wochenplan und den Einkauf zu organisieren."
+        },
+        "pt": {
+          "titulo": "Obrigado por usar o Cook!",
+          "cuerpo": "Obrigado por instalar e usar o Cook. Esperamos que o ajude a organizar o menu da semana e as compras."
+        },
+        "ru": {
+          "titulo": "Спасибо, что пользуетесь Cook!",
+          "cuerpo": "Спасибо, что установили Cook. Надеемся, он поможет вам планировать меню на неделю и покупки."
+        },
+        "zh": {
+          "titulo": "感谢使用 Cook！",
+          "cuerpo": "感谢安装和使用 Cook。希望它能帮你安排一周的菜单和购物。"
+        },
+        "ja": {
+          "titulo": "Cook をご利用いただきありがとうございます！",
+          "cuerpo": "Cook をインストールしていただきありがとうございます。一週間の献立と買い物の計画に役立てば幸いです。"
+        },
+        "ko": {
+          "titulo": "Cook을 사용해 주셔서 감사합니다!",
+          "cuerpo": "Cook을 설치해 주셔서 감사합니다. 한 주의 식단과 장보기를 계획하는 데 도움이 되길 바랍니다."
+        }
+      }
     }
   ]
 }

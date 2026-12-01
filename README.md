@@ -41,7 +41,7 @@ es válido.
 
 | Campo | Qué hace |
 |---|---|
-| `id` | Nombre único del aviso. Si el usuario pulsa «No mostrar más», ese `id` no vuelve a salir. **Para que un aviso vuelva a salir a todos, cámbiale el `id`.** |
+| `id` | Nombre del aviso (puede repetirse solo en apps distintas). Si el usuario pulsa «No mostrar más», ese `id` no vuelve a salir. **Para que un aviso vuelva a salir a todos, cámbiale el `id`.** |
 | `apps` | `["todas"]` o una lista: `pliegopdf`, `cook`, `teleo`, `lincescan`, `hermeo`, `warrantyvault`, `tecla`, `taller`, `misalud`… |
 | `plataformas` | `android`, `windows` o las dos. Si falta, sale en las dos. |
 | `desde` / `hasta` | Fechas `AAAA-MM-DD` (incluidas). Vacío = sin límite. |

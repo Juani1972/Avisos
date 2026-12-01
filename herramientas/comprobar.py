@@ -10,12 +10,19 @@ def main(ruta):
         datos = json.load(open(ruta, encoding="utf-8"))
     except json.JSONDecodeError as e:
         sys.exit(f"ERROR: el JSON no es válido (línea {e.lineno}, columna {e.colno}): {e.msg}")
-    errores, avisos_vistos = [], set()
+    errores, apps_por_id, total = [], {}, 0
     for i, a in enumerate(datos.get("avisos", []), 1):
+        total += 1
         donde = f"aviso {i} ({a.get('id', 'sin id')})"
+        apps = {str(x).lower() for x in a.get("apps", [])}
         if not a.get("id"): errores.append(f"{donde}: falta el id")
-        elif a["id"] in avisos_vistos: errores.append(f"{donde}: id repetido")
-        avisos_vistos.add(a.get("id"))
+        else:
+            # El mismo id vale para apps distintas (cada app guarda lo suyo),
+            # pero no dos veces para la misma app.
+            previas = apps_por_id.setdefault(a["id"], set())
+            if previas & apps or (previas and "todas" in apps) or "todas" in previas:
+                errores.append(f"{donde}: id repetido para la misma app")
+            previas |= apps
         if not a.get("apps"): errores.append(f"{donde}: falta 'apps'")
         for campo in ("desde", "hasta"):
             v = a.get(campo, "")
@@ -33,6 +40,6 @@ def main(ruta):
         if faltan: print(f"Nota: {donde} no tiene {', '.join(sorted(faltan))} (se usará inglés o español)")
     if errores:
         sys.exit("ERRORES:\n- " + "\n- ".join(errores))
-    print(f"OK: {len(avisos_vistos)} aviso(s)")
+    print(f"OK: {total} aviso(s)")
 
 main(sys.argv[1] if len(sys.argv) > 1 else "avisos.json")
