@@ -1,6 +1,6 @@
 # Ownshot – Política de privacidad / Privacy Policy
 
-*Última actualización / Last updated: 5 de diciembre de 2026 / December 5, 2026*
+*Última actualización / Last updated: 6 de diciembre de 2026 / December 6, 2026*
 
 [Español](#español) · [English](#english)
 
@@ -26,6 +26,7 @@ La app **no pide permiso de ubicación** y no añade coordenadas GPS a tus fotos
 - Mientras editas, la app guarda copias temporales en su almacenamiento interno privado, que se borran automáticamente.
 - Los metadatos (EXIF) de las fotos se quedan en tu teléfono. La app ofrece una opción para guardar las fotos sin metadatos identificativos.
 - Si usas **Compartir**, la foto se envía a la app que tú elijas. Desde ese momento, se aplica la política de privacidad de esa app.
+- Los botones **Nuestras apps**, **Valorar la app** y **Compartir Ownshot** solo abren Google Play o la app que elijas para compartir el enlace. Ownshot no se conecta a nada.
 
 ### 4. Google Play
 Si instalas la app desde Google Play, Google puede tratar datos según su propia [política de privacidad](https://policies.google.com/privacy), por ejemplo para descargas, actualizaciones o informes de fallos que hayas aceptado en tu dispositivo. El desarrollador no recibe datos que te identifiquen.
@@ -64,6 +65,7 @@ The app **does not request location permission** and does not add GPS coordinate
 - While you edit, the app keeps temporary copies in its private internal storage, which are deleted automatically.
 - Photo metadata (EXIF) stays on your phone. The app offers an option to save photos without identifying metadata.
 - If you use **Share**, the photo is sent to the app you choose. From then on, that app's privacy policy applies.
+- The **Our apps**, **Rate the app** and **Share Ownshot** buttons only open Google Play or the app you choose to share the link with. Ownshot itself connects to nothing.
 
 ### 4. Google Play
 If you install the app from Google Play, Google may process data under its own [privacy policy](https://policies.google.com/privacy), for example for downloads, updates or crash reports you have allowed on your device. The developer does not receive data that identifies you.
