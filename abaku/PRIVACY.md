@@ -1,4 +1,4 @@
-# Finanzas (Finances) – Política de privacidad / Privacy Policy
+# Abaku – Política de privacidad / Privacy Policy
 
 *Última actualización / Last updated: 15 de diciembre de 2026 / December 15, 2026*
 
@@ -8,7 +8,7 @@
 
 ## Español
 
-**Finanzas** («la app», *Finances* en inglés) es una app de finanzas personales para apuntar gastos e ingresos, hacer presupuestos y ahorrar, desarrollada por **Juan Orozco González** («el desarrollador»). Esta política explica qué datos trata la app. En resumen: **ninguno sale de tu teléfono**.
+**Abaku** («la app») es una app de finanzas personales para apuntar gastos e ingresos, hacer presupuestos y ahorrar, desarrollada por **Juan Orozco González** («el desarrollador»). Esta política explica qué datos trata la app. En resumen: **ninguno sale de tu teléfono**.
 
 ### 1. Datos que recogemos
 **Ninguno.** La app no recoge, no envía y no comparte datos personales, financieros ni de uso. No tiene cuentas de usuario, anuncios, analíticas, rastreadores ni informes de errores automáticos, y no se conecta a ningún servidor.
@@ -30,7 +30,7 @@ Si instalas la app desde Google Play, Google puede tratar datos según su propia
 La app no está dirigida a menores de 13 años y no recoge datos de nadie.
 
 ### 6. Tus derechos
-Como la app no recoge datos personales, el desarrollador no tiene datos tuyos que consultar, corregir o borrar. Puedes borrar todos tus datos desde Android (Ajustes › Apps › Finanzas › Almacenamiento › Borrar datos) o desinstalando la app. Si tienes cualquier duda, puedes escribir al correo de contacto.
+Como la app no recoge datos personales, el desarrollador no tiene datos tuyos que consultar, corregir o borrar. Puedes borrar todos tus datos desde Android (Ajustes › Apps › Abaku › Almacenamiento › Borrar datos) o desinstalando la app. Si tienes cualquier duda, puedes escribir al correo de contacto.
 
 ### 7. Cambios
 Si esta política cambia, se publicará aquí con una nueva fecha de actualización.
@@ -42,7 +42,7 @@ Juan Orozco González — **joe886529@gmail.com**
 
 ## English
 
-**Finances** ("the app", *Finanzas* in Spanish) is a personal finance app to track expenses and income, plan budgets and save, developed by **Juan Orozco González** ("the developer"). This policy explains what data the app handles. In short: **nothing leaves your phone**.
+**Abaku** ("the app") is a personal finance app to track expenses and income, plan budgets and save, developed by **Juan Orozco González** ("the developer"). This policy explains what data the app handles. In short: **nothing leaves your phone**.
 
 ### 1. Data we collect
 **None.** The app does not collect, transmit or share any personal, financial or usage data. It has no user accounts, ads, analytics, trackers or automatic crash reporting, and it does not connect to any server.
@@ -64,7 +64,7 @@ If you install the app from Google Play, Google may process data under its own [
 The app is not directed at children under 13 and does not collect anyone's data.
 
 ### 6. Your rights
-Because the app collects no personal data, the developer holds no data about you to access, correct or delete. You can delete all your data from Android (Settings › Apps › Finances › Storage › Clear data) or by uninstalling the app. If you have any questions, you can write to the contact email.
+Because the app collects no personal data, the developer holds no data about you to access, correct or delete. You can delete all your data from Android (Settings › Apps › Abaku › Storage › Clear data) or by uninstalling the app. If you have any questions, you can write to the contact email.
 
 ### 7. Changes
 If this policy changes, the new version will be published here with a new "last updated" date.
